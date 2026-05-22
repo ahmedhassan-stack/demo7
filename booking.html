@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>احجز الآن | نقلتي لخدمات نقل الأثاث بالرياض</title>
+  <meta name="description" content="احجز خدمة نقل الأثاث مع نقلتي في الرياض. نموذج حجز احترافي مع توليد رسالة واتساب تلقائياً تحتوي جميع بيانات الطلب." />
+  <meta property="og:title" content="احجز الآن | نقلتي" />
+  <meta property="og:description" content="أرسل تفاصيل الحجز كاملة وافتح واتساب مباشرة برسالة منسقة وجاهزة." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1607227063002-677dc5fdf96f?auto=format&fit=crop&w=1600&q=80" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="العودة للرئيسية">
+        <span class="brand-badge">ن</span>
+        <span class="brand-text"><strong>نقلتي</strong><span>Naqlaty Moving Services</span></span>
+      </a>
+      <nav class="nav-links" id="mainMenu" aria-label="التنقل الرئيسي">
+        <a href="index.html">الرئيسية</a>
+        <a href="services.html">الخدمات</a>
+        <a href="booking.html">احجز الآن</a>
+        <a href="gallery.html">معرض الأعمال</a>
+        <a href="contact.html">التواصل</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-primary nav-whatsapp" href="https://wa.me/966551234567" target="_blank" rel="noopener"><span class="desktop-label">واتساب مباشر</span><span class="mobile-label">واتساب</span></a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mainMenu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container booking-wrap">
+        <div class="intro panel reveal">
+          <span class="eyebrow">حجز سريع ومباشر</span>
+          <h1>املأ النموذج وسنجهز رسالتك على واتساب تلقائياً.</h1>
+          <p>صممنا نموذج الحجز ليجمع كل التفاصيل المهمة من أول مرة: نوع العقار، عدد الغرف، الطابق، المصعد، التغليف، الفك والتركيب، وتاريخ التنفيذ. بهذه الطريقة يصلنا طلبك مرتباً وواضحاً.</p>
+          <div class="mini-list">
+            <div class="mini-item"><div><strong>استجابة أسرع</strong><div>البيانات تصلنا مكتملة لتسريع التسعير والتأكيد.</div></div></div>
+            <div class="mini-item"><div><strong>رسالة منظمة</strong><div>كل الحقول تُرسل في رسالة واتساب جاهزة بدون أي نقص.</div></div></div>
+            <div class="mini-item"><div><strong>مناسب للجوال</strong><div>تجربة حجز مريحة وسريعة Mobile First بالكامل.</div></div></div>
+          </div>
+          <div class="aside-grid">
+            <article class="card"><h3>الخدمات المتاحة</h3><ul class="check-list"><li>نقل أثاث منزلي وتجاري</li><li>فك وتركيب</li><li>تغليف احترافي</li><li>تخزين وشحن بين المدن</li></ul></article>
+            <article class="card"><h3>المناطق المخدومة</h3><p>شمال الرياض، شرق الرياض، غرب الرياض، جنوب الرياض، النرجس، الياسمين، الملقا، الصحافة، العارض.</p></article>
+          </div>
+        </div>
+
+        <form class="booking-form panel reveal" id="bookingForm" novalidate>
+          <div class="form-head">
+            <h2>نموذج الحجز</h2>
+            <p>أدخل بياناتك بدقة، وعند الإرسال سيتم فتح واتساب برسالة مرتبة تحتوي كل التفاصيل.</p>
+          </div>
+          <div class="form-grid" style="margin-top: 22px;">
+            <div class="field"><label for="fullName">الاسم الكامل *</label><input class="control" id="fullName" type="text" required aria-describedby="fullNameError" /><div class="error-text" id="fullNameError"></div></div>
+            <div class="field"><label for="phone">رقم الجوال *</label><input class="control" id="phone" type="tel" inputmode="tel" required aria-describedby="phoneError" placeholder="05xxxxxxxx أو 9665xxxxxxx" /><div class="error-text" id="phoneError"></div></div>
+            <div class="field"><label for="moveCity">مدينة النقل *</label><input class="control" id="moveCity" type="text" value="الرياض" required aria-describedby="moveCityError" /><div class="error-text" id="moveCityError"></div></div>
+            <div class="field"><label for="currentDistrict">الحي الحالي *</label><input class="control" id="currentDistrict" type="text" required aria-describedby="currentDistrictError" /><div class="error-text" id="currentDistrictError"></div></div>
+            <div class="field"><label for="newLocation">الموقع الجديد *</label><input class="control" id="newLocation" type="text" required aria-describedby="newLocationError" /><div class="error-text" id="newLocationError"></div></div>
+            <div class="field"><label for="propertyType">نوع العقار *</label><select class="control" id="propertyType" required aria-describedby="propertyTypeError"><option value="">اختر نوع العقار</option><option>شقة</option><option>فيلا</option><option>دور</option><option>مكتب</option><option>مستودع</option></select><div class="error-text" id="propertyTypeError"></div></div>
+            <div class="field"><label for="roomsCount">عدد الغرف *</label><select class="control" id="roomsCount" required aria-describedby="roomsCountError"><option value="">اختر عدد الغرف</option><option>1 غرفة</option><option>2 غرف</option><option>3 غرف</option><option>4 غرف</option><option>5 غرف فأكثر</option></select><div class="error-text" id="roomsCountError"></div></div>
+            <div class="field"><label for="floorNumber">الدور *</label><select class="control" id="floorNumber" required aria-describedby="floorNumberError"><option value="">اختر الدور</option><option>أرضي</option><option>الأول</option><option>الثاني</option><option>الثالث</option><option>الرابع أو أعلى</option></select><div class="error-text" id="floorNumberError"></div></div>
+            <div class="field"><label for="elevator">هل يوجد مصعد؟ *</label><select class="control" id="elevator" required aria-describedby="elevatorError"><option value="">اختر</option><option>نعم</option><option>لا</option></select><div class="error-text" id="elevatorError"></div></div>
+            <div class="field"><label for="heavyFurniture">هل يوجد أثاث ثقيل؟ *</label><select class="control" id="heavyFurniture" required aria-describedby="heavyFurnitureError"><option value="">اختر</option><option>نعم</option><option>لا</option></select><div class="error-text" id="heavyFurnitureError"></div></div>
+            <div class="field"><label for="needsWrapping">هل يحتاج تغليف؟ *</label><select class="control" id="needsWrapping" required aria-describedby="needsWrappingError"><option value="">اختر</option><option>نعم</option><option>لا</option></select><div class="error-text" id="needsWrappingError"></div></div>
+            <div class="field"><label for="needsAssembly">هل يحتاج فك وتركيب؟ *</label><select class="control" id="needsAssembly" required aria-describedby="needsAssemblyError"><option value="">اختر</option><option>نعم</option><option>لا</option></select><div class="error-text" id="needsAssemblyError"></div></div>
+            <div class="field"><label for="moveDate">التاريخ *</label><input class="control" id="moveDate" type="date" required aria-describedby="moveDateError" /><div class="error-text" id="moveDateError"></div></div>
+            <div class="field"><label for="moveTime">الوقت *</label><input class="control" id="moveTime" type="time" required aria-describedby="moveTimeError" /><div class="error-text" id="moveTimeError"></div></div>
+            <div class="field" style="grid-column: 1 / -1;"><label for="notes">ملاحظات إضافية</label><textarea class="control" id="notes" aria-describedby="notesError" placeholder="اكتب أي تفاصيل إضافية مثل وجود زجاج، بيانو، أجهزة حساسة، أو تعليمات خاصة بالموقع..."></textarea><div class="error-text" id="notesError"></div></div>
+          </div>
+          <button class="btn btn-dark" id="submitBtn" type="submit" style="margin-top: 10px; width: 100%;">
+            <span id="spinnerSlot" aria-hidden="true"></span>
+            <span class="btn-label">إرسال الطلب عبر واتساب</span>
+          </button>
+          <div class="status-box" id="statusBox" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h3>نقلتي | Naqlaty Moving Services</h3><p>حجز منظم وسريع لخدمات نقل الأثاث في الرياض مع تجربة عالية التحويل ومباشرة عبر واتساب.</p></div>
+        <div><h4>الصفحات</h4><div class="footer-links"><a href="index.html">الرئيسية</a><a href="services.html">الخدمات</a><a href="booking.html">احجز الآن</a><a href="gallery.html">معرض الأعمال</a><a href="contact.html">التواصل</a></div></div>
+        <div><h4>التواصل</h4><div class="footer-links"><a href="tel:+966551234567">966551234567+</a><a href="mailto:info@naqlaty.com">info@naqlaty.com</a><span>الرياض - المملكة العربية السعودية</span><span>يومياً: 7:00 ص - 11:00 م</span></div></div>
+        <div><h4>السوشال</h4><div class="socials"><a class="social-badge" href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2.2A2.8 2.8 0 0 0 4.2 7v10A2.8 2.8 0 0 0 7 19.8h10a2.8 2.8 0 0 0 2.8-2.8V7A2.8 2.8 0 0 0 17 4.2H7Zm10.45 1.65a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2.2A2.8 2.8 0 1 0 12 14.8 2.8 2.8 0 0 0 12 9.2Z"/></svg></a><a class="social-badge" href="https://snapchat.com/" target="_blank" rel="noopener" aria-label="Snapchat"><svg viewBox="0 0 24 24"><path d="M12 2.3c2.6 0 4.6 2 4.6 4.5 0 .5-.1 1-.2 1.4.8.5 1.2 1.4 1.2 2.5 0 .3.2.5.5.6.4.1.8.2 1.1.4.3.2.4.6.2.9-.4.8-1.4 1.3-2.3 1.4-.3.8-1 1.6-2.2 1.9-.1.7-.6 1.3-1.4 1.3s-1.3-.4-1.5-.8c-.2.4-.8.8-1.5.8s-1.3-.6-1.4-1.3c-1.2-.3-1.9-1.1-2.2-1.9-.9-.1-1.9-.6-2.3-1.4-.2-.3-.1-.7.2-.9.3-.2.7-.3 1.1-.4.3-.1.5-.3.5-.6 0-1.1.4-2 1.2-2.5-.1-.4-.2-.9-.2-1.4C7.4 4.3 9.4 2.3 12 2.3Z"/></svg></a><a class="social-badge" href="https://tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M14.5 2c.5 2.2 1.8 3.7 4.1 4v3a7.2 7.2 0 0 1-4.1-1.2v6.3a5.7 5.7 0 1 1-5.7-5.7c.3 0 .6 0 .9.1v3.1a2.7 2.7 0 1 0 1.8 2.5V2h3Z"/></svg></a></div></div>
+      </div>
+      <div class="footer-bottom">© <span data-year></span> نقلتي. جميع الحقوق محفوظة.</div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/966551234567" target="_blank" rel="noopener" aria-label="واتساب">
+    <svg viewBox="0 0 24 24"><path d="M17.6 14.4c-.3-.2-1.7-.8-2-1-.3-.1-.5-.2-.7.2s-.8 1-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-1-1.6-2.1-1.8-2.5-.2-.3 0-.5.1-.7.1-.1.3-.4.5-.6.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5S8.8 6.3 8.5 5.5c-.2-.7-.5-.6-.7-.6h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.4 1.1 2.8 1.2 3c.2.2 2.1 3.3 5.1 4.6.7.3 1.3.5 1.8.7.8.2 1.5.2 2 .1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.4M12 2.2C6.6 2.2 2.2 6.5 2.2 11.9c0 1.7.4 3.2 1.2 4.6L2 22l5.7-1.5c1.3.7 2.8 1 4.3 1 5.4 0 9.8-4.4 9.8-9.8S17.4 2.2 12 2.2m0 17.6c-1.3 0-2.6-.4-3.7-1.1l-.3-.2-3.4.9.9-3.3-.2-.3c-.7-1.1-1.1-2.4-1.1-3.8 0-4.3 3.5-7.8 7.8-7.8s7.8 3.5 7.8 7.8-3.5 7.8-7.8 7.8"/></svg>
+  </a>
+
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/booking.js" defer></script>
+</body>
+</html>
